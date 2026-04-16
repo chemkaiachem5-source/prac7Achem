@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio</title>
+
+<style>
+:root {
+  --bg:#0f172a;
+  --text:#fff;
+  --card:#1e293b;
+}
+
+body {
+  margin:0;
+  font-family:Arial;
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* NAV */
+nav {
+  display:flex;
+  justify-content:space-between;
+  padding:15px 40px;
+  position:fixed;
+  width:100%;
+  background:var(--bg);
+  z-index:1000;
+}
+
+/* HERO */
+.hero {
+  height:150vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+/* ABOUT */
+.about {
+  display:flex;
+  gap:40px;
+  flex-wrap:wrap;
+  align-items:center;
+}
+
+.profile-pic {
+  width:250px;
+  height:250px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid #38bdf8;
+}
+
+.about-text {
+  max-width:500px;
+}
+
+/* PROJECTS */
+.projects {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:20px;
+}
+
+.project {
+  background:var(--card);
+  border-radius:10px;
+  overflow:hidden;
+  transition:0.3s;
+}
+
+.project:hover {
+  transform:translateY(-10px);
+}
+
+.project img {
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.project-content {
+  padding:15px;
+}
+
+/* DETAILS + CONTACT */
+.details-card, .contact-card {
+  background:var(--card);
+  padding:20px;
+  border-radius:10px;
+  max-width:500px;
+}
+
+.details-card p, .contact-card p {
+  margin:10px 0;
+}
+
+a {
+  color:#38bdf8;
+  text-decoration:none;
+}
+
+a:hover {
+  text-decoration:underline;
+}
+
+/* SECTIONS */
+section {
+  padding:80px 40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav>
+  <h2>MyPortfolio</h2>
+</nav>
+
+<section class="hero">
+  <h1>Hi, I'm Chemkai</h1>
+  <p> Your Personal Web Developer</p>
+</section>
+
+<!-- ABOUT -->
+<section class="about">
+  <img src="picture1.jpg" alt="My Photo" class="profile-pic">
+
+  <div class="about-text">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate developer who builds modern websites.
+      I mostly work on the frontend of the web designing but i also 
+      like doing the backend, i find it interesting and fun to do.
+    </p>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section>
+  <h2>My Projects</h2>
+
+  <div class="projects">
+
+    <div class="project">
+      <img src="picture2.png" alt="Project 1">
+      <div class="project-content">
+        <h3>Project Title 1</h3>
+        <p>Short description of your project.</p>
+      </div>
+    </div>
+
+    <div class="project">
+      <img src="picture3.webp" alt="Project 2">
+      <div class="project-content">
+        <h3>Project Title 2</h3>
+        <p>Short description of your project.</p>
+      </div>
+    </div>
+
+    <div class="project">
+      <img src="picture4.webp" alt="Project 3">
+      <div class="project-content">
+        <h3>Project Title 3</h3>
+        <p>Short description of your project.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- DETAILS -->
+<section>
+  <h2>My Details</h2>
+
+  <div class="details-card">
+    <p><strong>Name:</strong>Chemkai Konyak</p>
+    <p><strong>Location:</strong> KOHIMA, INDIA</p>
+    <p><strong>Education:</strong> NIELIT KOHIMA</p>
+    <p><strong>Skills:</strong> HTML, CSS, JavaScript</p>
+    <p><strong>Languages:</strong> English, Hindi</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section>
+  <h2>Contact Me</h2>
+
+  <div class="contact-card">
+    <p>📧 Email: <a href="mailto:chemkaiachem5@gmail.com">chemkaiachem5@gmail.com</a></p>
+    <p>📱 Phone: <a href="tel:8732020909">8732020909</a></p>
+    <p>💻 GitHub: <a href="#">github.com/chemkaiachem5-source</a></p>
+  </div>
+</section>
+
+</body>
+</html>
